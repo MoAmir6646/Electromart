@@ -49,7 +49,7 @@ const Footer = () => {
         <hr className="my-8 border-gray-800" />
 
         <div className="flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-gray-500">
-          <p>© 2026 ElectroMart. All rights reserved.</p>
+          <p>© 2026 ElectroMart. All rights reserved. Developed by amir</p>
           <div className="flex items-center gap-4">
             <a href="#" className="hover:text-primary-400">Privacy Policy</a>
             <a href="#" className="hover:text-primary-400">Terms of Service</a>
